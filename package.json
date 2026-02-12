@@ -1,0 +1,24 @@
+{
+  "name": "winninautomacao",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "cucumber": "node tests/bdd/support/run-with-report.js",
+    "cucumber:headless": "HEADLESS=true node tests/bdd/support/run-with-report.js",
+    "cucumber:headed": "HEADLESS=false node tests/bdd/support/run-with-report.js",
+    "api": "node tests/bdd/support/run-with-report.js --tags \"@api\"",
+    "api:usuarios": "node tests/bdd/support/run-with-report.js --tags \"@usuarios\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "typescript": "^5.0.0",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.2",
+    "multiple-cucumber-html-reporter": "^3.7.0",
+    "ts-node": "^10.9.2"
+  }
+}

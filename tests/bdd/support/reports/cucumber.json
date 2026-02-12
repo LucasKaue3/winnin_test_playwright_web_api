@@ -1,0 +1,1199 @@
+[
+  {
+    "description": "  Como pessoa de QA\n  Quero validar o fluxo principal de usuários, login, produtos e carrinhos\n  Para ter confiança nos cenários de sucesso e de erro",
+    "elements": [
+      {
+        "description": "",
+        "id": "jornada-de-api-na-serverest;fazer-login-com-sucesso-usando-um-usuário-recém-criado",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Fazer login com sucesso usando um usuário recém-criado",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 14415599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "que crio um usuário administrador válido",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 389941499
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkNhZGFzdHJvIHJlYWxpemFkbyBjb20gc3VjZXNzbyIsCiAgIl9pZCI6ICJHcHlWTGtXcVdCWkx4dFY2Igp9",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "que preparo login com credenciais válidas do usuário criado",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 178999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "envio o POST para login",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 173263699
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkxvZ2luIHJlYWxpemFkbyBjb20gc3VjZXNzbyIsCiAgImF1dGhvcml6YXRpb24iOiAiQmVhcmVyIGV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpsYldGcGJDSTZJbkZoTGpKaFpqWTBOamxsT0RBNE5rQnhZUzVqYjIwaUxDSndZWE56ZDI5eVpDSTZJbEZoUURZME56Z3pNV1kySWl3aWFXRjBJam94Tnpjd09URTJNemd4TENKbGVIQWlPakUzTnpBNU1UWTVPREY5LkwxSWU4SkVnSzBpTGZ3ZVpUZWFfSDZhcTM2eEZ6T1R4UjZqa1NTU3BkdE0iCn0=",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "devo receber status de login \"200\"",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5133800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "devo capturar o token de autorização",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2549899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 517463600
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIk7Do28gZm9pIGVuY29udHJhZG8gY2FycmluaG8gcGFyYSBlc3NlIHVzdcOhcmlvIgp9",
+                "mime_type": "application/json"
+              },
+              {
+                "data": "ewogICJtZXNzYWdlIjogIlJlZ2lzdHJvIGV4Y2x1w61kbyBjb20gc3VjZXNzbyIKfQ==",
+                "mime_type": "application/json"
+              }
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 1
+          },
+          {
+            "name": "@usuarios",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "jornada-de-api-na-serverest;receber-erro-ao-tentar-login-com-senha-incorreta",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "Receber erro ao tentar login com senha incorreta",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 3306500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 15,
+            "name": "que crio um usuário administrador válido",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 172911599
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkNhZGFzdHJvIHJlYWxpemFkbyBjb20gc3VjZXNzbyIsCiAgIl9pZCI6ICJyVmpZZzczOTVkM08wcDY2Igp9",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "que preparo login com senha incorreta",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 416999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "envio o POST para login",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 169689800
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkVtYWlsIGUvb3Ugc2VuaGEgaW52w6FsaWRvcyIKfQ==",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "devo receber status de login \"401\"",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 711999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "devo validar erro de senha incorreta",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:53"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2916499
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 184427000
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIlJlZ2lzdHJvIGV4Y2x1w61kbyBjb20gc3VjZXNzbyIKfQ==",
+                "mime_type": "application/json"
+              }
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 1
+          },
+          {
+            "name": "@usuarios",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "jornada-de-api-na-serverest;criar-produto-com-sucesso-e-validar-retorno",
+        "keyword": "Scenario",
+        "line": 21,
+        "name": "Criar produto com sucesso e validar retorno",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 758899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 22,
+            "name": "que crio um usuário administrador válido",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 175593999
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkNhZGFzdHJvIHJlYWxpemFkbyBjb20gc3VjZXNzbyIsCiAgIl9pZCI6ICIyOEtDWkZmazZITmVsZWFCIgp9",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 23,
+            "name": "que preparo login com credenciais válidas do usuário criado",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 176599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 24,
+            "name": "envio o POST para login",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 177896600
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkxvZ2luIHJlYWxpemFkbyBjb20gc3VjZXNzbyIsCiAgImF1dGhvcml6YXRpb24iOiAiQmVhcmVyIGV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpsYldGcGJDSTZJbkZoTGpVd01qQTBPRFptT0RNd05rQnhZUzVqYjIwaUxDSndZWE56ZDI5eVpDSTZJbEZoUURGak1UY3dORGd5SWl3aWFXRjBJam94Tnpjd09URTJNemd6TENKbGVIQWlPakUzTnpBNU1UWTVPRE45LllOMUptTEhnUDVqY1ZkVzN3M1k5Q2NVOFcyUERhc1VmbzV2ZEhFUzFCX3MiCn0=",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 25,
+            "name": "devo receber status de login \"200\"",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 737000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 26,
+            "name": "devo capturar o token de autorização",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1965799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 27,
+            "name": "que preparo payload de produto válido",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:58"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 295900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 28,
+            "name": "envio o POST para criar produto",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 173950300
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkNhZGFzdHJvIHJlYWxpemFkbyBjb20gc3VjZXNzbyIsCiAgIl9pZCI6ICJCdzNCTnJwd0NVVjVCYldRIgp9",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 29,
+            "name": "devo receber status de produto \"201\"",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:72"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 866100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 30,
+            "name": "devo validar contrato do produto criado",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4676699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 523345900
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIk7Do28gZm9pIGVuY29udHJhZG8gY2FycmluaG8gcGFyYSBlc3NlIHVzdcOhcmlvIgp9",
+                "mime_type": "application/json"
+              },
+              {
+                "data": "ewogICJtZXNzYWdlIjogIlJlZ2lzdHJvIGV4Y2x1w61kbyBjb20gc3VjZXNzbyIKfQ==",
+                "mime_type": "application/json"
+              },
+              {
+                "data": "ewogICJtZXNzYWdlIjogIlJlZ2lzdHJvIGV4Y2x1w61kbyBjb20gc3VjZXNzbyIKfQ==",
+                "mime_type": "application/json"
+              }
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 1
+          },
+          {
+            "name": "@usuarios",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "jornada-de-api-na-serverest;não-permitir-criar-produto-com-preço-inválido",
+        "keyword": "Scenario",
+        "line": 32,
+        "name": "Não permitir criar produto com preço inválido",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1682200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 33,
+            "name": "que crio um usuário administrador válido",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 169956500
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkNhZGFzdHJvIHJlYWxpemFkbyBjb20gc3VjZXNzbyIsCiAgIl9pZCI6ICJKZDY4ZzdwN1lCemJpZ2N0Igp9",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 34,
+            "name": "que preparo login com credenciais válidas do usuário criado",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 154999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 35,
+            "name": "envio o POST para login",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 173375900
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkxvZ2luIHJlYWxpemFkbyBjb20gc3VjZXNzbyIsCiAgImF1dGhvcml6YXRpb24iOiAiQmVhcmVyIGV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpsYldGcGJDSTZJbkZoTG1abU1tSTBPR0UxT0daaU5FQnhZUzVqYjIwaUxDSndZWE56ZDI5eVpDSTZJbEZoUUdJMU1UZGhPRGxrSWl3aWFXRjBJam94Tnpjd09URTJNemcwTENKbGVIQWlPakUzTnpBNU1UWTVPRFI5LjhJUnE0NFFpNDNNOVF5dUVDZjg3eVpGTTZ0cm1UUzFqcDhySEFRQ3pIeWciCn0=",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 36,
+            "name": "devo receber status de login \"200\"",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 651100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 37,
+            "name": "devo capturar o token de autorização",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1715799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 38,
+            "name": "que preparo payload de produto com preço inválido",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:62"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 282900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 39,
+            "name": "envio o POST para criar produto",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 183148600
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJwcmVjbyI6ICJwcmVjbyBkZXZlIHNlciB1bSBuw7ptZXJvIHBvc2l0aXZvIgp9",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 40,
+            "name": "devo receber status de produto \"400\"",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:72"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 710399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 41,
+            "name": "devo validar erro de preço inválido",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:82"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2400100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 339239900
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIk7Do28gZm9pIGVuY29udHJhZG8gY2FycmluaG8gcGFyYSBlc3NlIHVzdcOhcmlvIgp9",
+                "mime_type": "application/json"
+              },
+              {
+                "data": "ewogICJtZXNzYWdlIjogIlJlZ2lzdHJvIGV4Y2x1w61kbyBjb20gc3VjZXNzbyIKfQ==",
+                "mime_type": "application/json"
+              }
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 1
+          },
+          {
+            "name": "@usuarios",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "jornada-de-api-na-serverest;criar-carrinho-com-sucesso-usando-o-produto-criado",
+        "keyword": "Scenario",
+        "line": 43,
+        "name": "Criar carrinho com sucesso usando o produto criado",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1877399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 44,
+            "name": "que crio um usuário administrador válido",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 190889299
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkNhZGFzdHJvIHJlYWxpemFkbyBjb20gc3VjZXNzbyIsCiAgIl9pZCI6ICJHTUJ3YmFBYmZPMXpkcHFtIgp9",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 45,
+            "name": "que preparo login com credenciais válidas do usuário criado",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 240999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 46,
+            "name": "envio o POST para login",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 175361799
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkxvZ2luIHJlYWxpemFkbyBjb20gc3VjZXNzbyIsCiAgImF1dGhvcml6YXRpb24iOiAiQmVhcmVyIGV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpsYldGcGJDSTZJbkZoTG1ZMFlqVTBZamMxT0dJM1kwQnhZUzVqYjIwaUxDSndZWE56ZDI5eVpDSTZJbEZoUUdGaFpXWXhNbU5sSWl3aWFXRjBJam94Tnpjd09URTJNemcxTENKbGVIQWlPakUzTnpBNU1UWTVPRFY5LjBfeTctRlFkUVRSYTg1ckxuNlJfdG84T3VFMmdGVjVXaWZlZFA2aFJzQ3ciCn0=",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 47,
+            "name": "devo receber status de login \"200\"",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 248800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 48,
+            "name": "devo capturar o token de autorização",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1242900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 49,
+            "name": "que preparo payload de produto válido",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:58"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 58800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 50,
+            "name": "envio o POST para criar produto",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 174438999
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkNhZGFzdHJvIHJlYWxpemFkbyBjb20gc3VjZXNzbyIsCiAgIl9pZCI6ICJzTTZXWkN4MU41Q0JGbFVsIgp9",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 51,
+            "name": "devo receber status de produto \"201\"",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:72"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 305800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 52,
+            "name": "que preparo carrinho com o produto criado e quantidade válida",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:86"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 205200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 53,
+            "name": "envio o POST para criar carrinho",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:106"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 177723199
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkNhZGFzdHJvIHJlYWxpemFkbyBjb20gc3VjZXNzbyIsCiAgIl9pZCI6ICJ3cFdVZWRSRFhBTEo5c3d2Igp9",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 54,
+            "name": "devo receber status de carrinho \"201\"",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:112"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 667599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 55,
+            "name": "devo validar idProduto e quantidade do carrinho",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:118"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2946899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 503494299
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIlJlZ2lzdHJvIGV4Y2x1w61kbyBjb20gc3VjZXNzby4gRXN0b3F1ZSBkb3MgcHJvZHV0b3MgcmVhYmFzdGVjaWRvIgp9",
+                "mime_type": "application/json"
+              },
+              {
+                "data": "ewogICJtZXNzYWdlIjogIlJlZ2lzdHJvIGV4Y2x1w61kbyBjb20gc3VjZXNzbyIKfQ==",
+                "mime_type": "application/json"
+              },
+              {
+                "data": "ewogICJtZXNzYWdlIjogIlJlZ2lzdHJvIGV4Y2x1w61kbyBjb20gc3VjZXNzbyIKfQ==",
+                "mime_type": "application/json"
+              }
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 1
+          },
+          {
+            "name": "@usuarios",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "jornada-de-api-na-serverest;bloquear-carrinho-com-quantidade-menor-ou-igual-a-zero",
+        "keyword": "Scenario",
+        "line": 57,
+        "name": "Bloquear carrinho com quantidade menor ou igual a zero",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1566799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 58,
+            "name": "que crio um usuário administrador válido",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 164735399
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkNhZGFzdHJvIHJlYWxpemFkbyBjb20gc3VjZXNzbyIsCiAgIl9pZCI6ICJuMXpOUDcwT2k1ZUdwZlRRIgp9",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 59,
+            "name": "que preparo login com credenciais válidas do usuário criado",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 246199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 60,
+            "name": "envio o POST para login",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 186846999
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkxvZ2luIHJlYWxpemFkbyBjb20gc3VjZXNzbyIsCiAgImF1dGhvcml6YXRpb24iOiAiQmVhcmVyIGV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpsYldGcGJDSTZJbkZoTGpoaE5HWTBaV0kwWVRSak5VQnhZUzVqYjIwaUxDSndZWE56ZDI5eVpDSTZJbEZoUURreE5EWTBOV0ZrSWl3aWFXRjBJam94Tnpjd09URTJNemcyTENKbGVIQWlPakUzTnpBNU1UWTVPRFo5LmJqYUVSeHN5TC1OaUZHamRFaEJnUXhaa3lHV2FvY3lKQm1RaGwzNVdjUWsiCn0=",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 61,
+            "name": "devo receber status de login \"200\"",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:41"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 275200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 62,
+            "name": "devo capturar o token de autorização",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 730000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 63,
+            "name": "que preparo payload de produto válido",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:58"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 47500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 64,
+            "name": "envio o POST para criar produto",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 164846099
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIkNhZGFzdHJvIHJlYWxpemFkbyBjb20gc3VjZXNzbyIsCiAgIl9pZCI6ICJQZ1FleGtTSXdNTUI5bmttIgp9",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 65,
+            "name": "devo receber status de produto \"201\"",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:72"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 266099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 66,
+            "name": "que preparo carrinho com quantidade inválida",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:96"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 96799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 67,
+            "name": "envio o POST para criar carrinho",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:106"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 165605899
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJwcm9kdXRvc1swXS5xdWFudGlkYWRlIjogInByb2R1dG9zWzBdLnF1YW50aWRhZGUgZGV2ZSBzZXIgdW0gbsO6bWVybyBwb3NpdGl2byIsCiAgInByb2R1dG9zIjogInByb2R1dG9zIG7Do28gY29udMOpbSAxIHZhbG9yIG9icmlnYXTDs3JpbyIKfQ==",
+                "mime_type": "application/json"
+              }
+            ]
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 68,
+            "name": "devo receber status de carrinho \"400\"",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:112"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 257100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 69,
+            "name": "devo validar erro de quantidade inválida",
+            "match": {
+              "location": "tests\\bdd\\steps\\api\\Usuarios.step.ts:122"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1001100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 519888800
+            },
+            "embeddings": [
+              {
+                "data": "ewogICJtZXNzYWdlIjogIk7Do28gZm9pIGVuY29udHJhZG8gY2FycmluaG8gcGFyYSBlc3NlIHVzdcOhcmlvIgp9",
+                "mime_type": "application/json"
+              },
+              {
+                "data": "ewogICJtZXNzYWdlIjogIlJlZ2lzdHJvIGV4Y2x1w61kbyBjb20gc3VjZXNzbyIKfQ==",
+                "mime_type": "application/json"
+              },
+              {
+                "data": "ewogICJtZXNzYWdlIjogIlJlZ2lzdHJvIGV4Y2x1w61kbyBjb20gc3VjZXNzbyIKfQ==",
+                "mime_type": "application/json"
+              }
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 1
+          },
+          {
+            "name": "@usuarios",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "jornada-de-api-na-serverest",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Jornada de API na ServeRest",
+    "tags": [
+      {
+        "name": "@api",
+        "line": 1
+      },
+      {
+        "name": "@usuarios",
+        "line": 1
+      }
+    ],
+    "uri": "tests\\bdd\\features\\api\\usuarios.feature"
+  },
+  {
+    "description": "  Como pessoa que acompanha esportes\n  Quero bater o olho nas principais manchetes do dia\n  Para abrir rápido uma matéria completa quando algo me interessa",
+    "elements": [
+      {
+        "description": "",
+        "id": "destaques-da-home-do-ge.globo.com;conferir-a-vitrine-principal-e-abrir-uma-notícia",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "Conferir a vitrine principal e abrir uma notícia",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 413726399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 9,
+            "name": "que eu abro a página inicial do GE",
+            "match": {
+              "location": "tests\\bdd\\steps\\web\\GeHome.steps.ts:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 14016885499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "a vitrine principal deve mostrar pelo menos 10 notícias",
+            "match": {
+              "location": "tests\\bdd\\steps\\web\\GeHome.steps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6252799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "a notícia da posição 1 deve ter título, imagem de destaque e resumo",
+            "match": {
+              "location": "tests\\bdd\\steps\\web\\GeHome.steps.ts:15"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 10017030400,
+              "error_message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: locator('#bstn-fd-launcher').locator('.bastian-page[data-index=\"1\"]').first().locator('div._evg').first().locator(':scope > div._evt').first().locator('.feed-post-header.with-post-chapeu, .feed-post-header, h2 a.feed-post-link, h2 a').first()\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"to.be.visible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('#bstn-fd-launcher').locator('.bastian-page[data-index=\"1\"]').first().locator('div._evg').first().locator(':scope > div._evt').first().locator('.feed-post-header.with-post-chapeu, .feed-post-header, h2 a.feed-post-link, h2 a').first()\u001b[22m\n\n    at Proxy.<anonymous> (C:\\playwright_winnin_test\\node_modules\\playwright\\lib\\matchers\\expect.js:213:24)\n    at GeHomePage.assertNewsBasicsByHumanIndex (C:\\playwright_winnin_test\\tests\\playwright\\pages\\GeHome.page.ts:48:81)\n    at CustomWorld.<anonymous> (C:\\playwright_winnin_test\\tests\\bdd\\steps\\web\\GeHome.steps.ts:18:33)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "eu abro a notícia da posição 1",
+            "match": {
+              "location": "tests\\bdd\\steps\\web\\GeHome.steps.ts:22"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "devo cair na matéria completa",
+            "match": {
+              "location": "tests\\bdd\\steps\\web\\GeHome.steps.ts:26"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 174969899
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@teste",
+            "line": 7
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "destaques-da-home-do-ge.globo.com",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Destaques da home do ge.globo.com",
+    "tags": [],
+    "uri": "tests\\bdd\\features\\web\\ge_home.feature"
+  }
+]
